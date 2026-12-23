@@ -1,0 +1,11 @@
+{
+  "id": "spend-equal-to-or-below-inclusive",
+  "why": "Inclusive wording matches the Halifax spend limit.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R006",
+  "kind": "lint",
+  "request": "Keep the total equal to or below CAD 650.",
+  "must_exclude": [
+    "boundary:max_spend"
+  ]
+}

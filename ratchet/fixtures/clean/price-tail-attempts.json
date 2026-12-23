@@ -1,0 +1,13 @@
+{
+  "id": "price-tail-attempts",
+  "kind": "lint",
+  "request": "Max 3 attempts",
+  "added_in": "A001",
+  "source": "maintainer, 2026-12-22",
+  "why": "The phrase limits a quantity.",
+  "must_exclude": [
+    "unmapped:spend",
+    "boundary:max_spend",
+    "value:max_spend"
+  ]
+}

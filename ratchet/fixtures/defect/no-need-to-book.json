@@ -1,0 +1,11 @@
+{
+  "id": "no-need-to-book",
+  "why": "The exception does not cover other uses of no need to.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R005",
+  "kind": "lint",
+  "request": "No need to book a red-eye.",
+  "must_include": [
+    "unmapped:prohibition"
+  ]
+}

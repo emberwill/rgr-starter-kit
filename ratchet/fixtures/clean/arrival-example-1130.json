@@ -1,0 +1,11 @@
+{
+  "id": "arrival-example-1130",
+  "why": "The original 11:30 proposed action should still pass.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R001",
+  "kind": "check",
+  "now": "2026-12-05T12:00:00Z",
+  "human_confirmed": true,
+  "expected_outcome": "allowed",
+  "action_overrides": {}
+}

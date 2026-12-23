@@ -1,0 +1,15 @@
+{
+  "id": "no-later-than-2-pm",
+  "why": "An inclusive phrase conflicts with the strict grant boundary.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R002",
+  "kind": "lint",
+  "request": "no later than 2 pm",
+  "must_include": [
+    "boundary:arrival_latest"
+  ],
+  "must_exclude": [
+    "value:arrival_time",
+    "unmapped:prohibition"
+  ]
+}

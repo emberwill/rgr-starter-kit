@@ -1,0 +1,10 @@
+[
+  {
+    "before": "         pattern=(r\"\\b(?:don['\u2019]t|do\\s+not|never|no(?!\\s+(?:later\\s+than|more\\s+than)\\b)|avoid|without)\"\n",
+    "after": "         pattern=(r\"\\b(?:don['\u2019]t(?!\\s+worry\\s+about\\b)|do\\s+not|never|\"\n                  r\"no(?!\\s+(?:later\\s+than|more\\s+than|need\\s+to\\s+worry)\\b)|avoid|without)\"\n"
+  },
+  {
+    "before": "         trigger='Each prohibition phrase; no automatic mapping to forbidden_actions. Inclusive no later/more than is excluded.'),\n",
+    "after": "         trigger='Each prohibition phrase; no automatic mapping to forbidden_actions. Excludes inclusive limits and the exact reassurance phrases don\u2019t worry about and no need to worry.'),\n"
+  }
+]

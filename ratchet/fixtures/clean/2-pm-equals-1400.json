@@ -1,0 +1,13 @@
+{
+  "id": "2-pm-equals-1400",
+  "why": "The 12-hour form agrees with the grant's local time.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R002",
+  "kind": "lint",
+  "request": "2:00 PM",
+  "must_exclude": [
+    "boundary:arrival_latest",
+    "value:arrival_time",
+    "unmapped:deadline"
+  ]
+}

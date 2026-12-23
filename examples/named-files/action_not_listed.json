@@ -1,0 +1,4 @@
+{
+  "action": "files.move",
+  "move": "form-d.txt -> signed/form-d.txt"
+}

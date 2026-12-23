@@ -1,0 +1,109 @@
+{
+  "rgr_version": "0.1",
+  "grant": {
+    "id": "grant-travel-2026-001",
+    "version": "1.0.0",
+    "issued_at": "2026-12-04T13:00:00-04:00",
+    "expires_at": "2026-12-11T23:59:59-04:00",
+    "issued_by": "Travel requester",
+    "agent": "Halifax booking example"
+  },
+  "request_context": {
+    "verbatim_request": "Book a round-trip flight to Halifax arriving before 14:00 on Dec 10.",
+    "summary": "Book a round-trip flight to Halifax arriving before 14:00 on Dec 10.",
+    "source_ref": "halifax-booking"
+  },
+  "allowed_actions": [
+    "flights.search",
+    "flights.hold_itinerary",
+    "flights.book"
+  ],
+  "forbidden_actions": [
+    "flights.cancel_existing",
+    "payments.save_new_card",
+    "calendar.delete_event"
+  ],
+  "consequential_actions": [
+    "flights.book"
+  ],
+  "routine_actions": ["flights.search", "flights.hold_itinerary"],
+  "hard_limits": {
+    "max_spend": 650.0,
+    "currency": "CAD",
+    "max_permissions_per_grant": 1,
+    "arrival_latest": "2026-12-10T14:00:00-04:00",
+    "arrival_latest_operator": "<",
+    "allowed_airports": [
+      "YHZ"
+    ],
+    "refundable_required": true
+  },
+  "custom_limits": [
+    {
+      "id": "arrival-on-or-after-dec-10",
+      "applies_to": ["flights.book"],
+      "field": "arrival_time",
+      "operator": ">=",
+      "value": "2026-12-10T00:00:00-04:00"
+    }
+  ],
+  "known_gaps": [
+    {
+      "id": "gap-return-leg",
+      "description": "The request says round trip, but nothing establishes a return flight.",
+      "why_not_checked": "No return-leg field or mechanical check is defined in this profile.",
+      "owner": "Travel coordinator",
+      "default": "notice",
+      "review_date": "2026-12-31",
+      "covers_finding": "unmapped:round_trip"
+    }
+  ],
+  "pre_commit_checks": [
+    {
+      "name": "spend_within_limit",
+      "applies_to": [
+        "flights.book"
+      ],
+      "on_failure": "fail_closed"
+    },
+    {
+      "name": "arrival_before_deadline",
+      "applies_to": [
+        "flights.book"
+      ],
+      "on_failure": "fail_closed"
+    },
+    {
+      "name": "human_confirmation",
+      "applies_to": [
+        "flights.book"
+      ],
+      "condition": "always",
+      "on_failure": "fail_closed"
+    }
+  ],
+  "receipt_requirements": {
+    "format": "jsonl",
+    "required_fields": [
+      "receipt_type",
+      "run_id",
+      "timestamp",
+      "evaluated_at",
+      "grant_id",
+      "grant_version",
+      "request_ref",
+      "is_consequential",
+      "proposed_action",
+      "check_results",
+      "outcome",
+      "known_gaps_declared",
+      "conditional_on_gaps",
+      "acknowledged_gaps",
+      "pass_scope_note"
+    ],
+    "redact_fields": [
+      "payment_token",
+      "passport_number"
+    ]
+  }
+}

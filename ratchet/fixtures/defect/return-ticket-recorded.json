@@ -1,0 +1,11 @@
+{
+  "id": "return-ticket-recorded",
+  "why": "The return-ticket phrase should produce a finding covered by the recorded gap.",
+  "source": "maintainer, 2026-12-21, seed S3",
+  "added_in": "R004",
+  "kind": "lint",
+  "request": "Book a return ticket to Halifax.",
+  "must_record": {
+    "unmapped:round_trip": "gap-return-leg"
+  }
+}

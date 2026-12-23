@@ -1,0 +1,11 @@
+{
+  "id": "price-tail-plus-tax",
+  "kind": "lint",
+  "request": "at most 700 plus tax",
+  "added_in": "A001",
+  "source": "maintainer, 2026-12-22",
+  "why": "Price wording denotes a spending bound.",
+  "must_include": [
+    "value:max_spend"
+  ]
+}

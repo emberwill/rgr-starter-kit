@@ -1,0 +1,11 @@
+{
+  "id": "dont-book-red-eye",
+  "why": "An explicit booking prohibition must still fire.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R005",
+  "kind": "lint",
+  "request": "Don't book a red-eye",
+  "must_include": [
+    "unmapped:prohibition"
+  ]
+}

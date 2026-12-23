@@ -1,0 +1,6 @@
+[
+  {
+    "before": "                            'return trip', 'return journey', 'return ticket', 'there and back', 'coming back')},\n         pattern=(r'\\b(?:round(?:\\s+|-)trip|return\\s+(?:flight|leg|trip|journey|ticket)|'\n                  r'there\\s+and\\s+back|coming\\s+back)\\b'),",
+    "after": "                            'return trip', 'return journey', 'return ticket', 'there and back', 'coming back',\n                            'flight both ways', 'flights both ways', 'fly both ways', 'travel both ways',\n                            'a ticket both ways')},\n         pattern=(r'\\b(?:round(?:\\s+|-)trip|return\\s+(?:flight|leg|trip|journey|ticket)|'\n                  r'there\\s+and\\s+back|coming\\s+back|'\n                  r'(?:flights?|fly|travel|a\\s+ticket)\\s+both\\s+ways)\\b'),"
+  }
+]

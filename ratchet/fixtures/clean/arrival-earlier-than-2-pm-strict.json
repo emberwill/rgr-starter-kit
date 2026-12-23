@@ -1,0 +1,11 @@
+{
+  "id": "arrival-earlier-than-2-pm-strict",
+  "why": "Strict wording matches the Halifax deadline.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R007",
+  "kind": "lint",
+  "request": "Arrive earlier than 2 p.m..",
+  "must_exclude": [
+    "boundary:arrival_latest"
+  ]
+}

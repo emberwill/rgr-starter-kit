@@ -1,0 +1,135 @@
+name: Field note
+description: How the kit worked on a real job. Takes about five minutes.
+title: "Field note: "
+labels: ["field note"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This will be public, along with your GitHub username.** Please leave out:
+
+        - names of people and organizations, and any name you've given your agent (the AI model and its maker are fine)
+        - contact details, account numbers, links and file names
+        - actual amounts, dates and places
+        - the wording of your request, grant or receipts
+        - anything confidential
+
+        If a colleague could work out which job it was, make it more general.
+
+        Only the first two questions and the confirmation at the end are required.
+  - type: input
+    id: job
+    attributes:
+      label: What kind of job was it?
+      description: In general terms.
+      placeholder: Sorting a shared folder
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: What happened?
+      options:
+        - Finished
+        - Partly finished
+        - Stopped partway
+        - Never started
+    validations:
+      required: true
+  - type: dropdown
+    id: undo
+    attributes:
+      label: If it went wrong, could it be undone?
+      options:
+        - Easily
+        - With some effort or cost
+        - "No"
+        - Don't know
+  - type: dropdown
+    id: affected
+    attributes:
+      label: Who else would be affected?
+      options:
+        - Nobody else
+        - People I work or live with
+        - Customers, clients or the public
+        - Don't know
+  - type: checkboxes
+    id: limits
+    attributes:
+      label: What kinds of limits did you set? (the protocol)
+      options:
+        - label: How many
+        - label: How much money
+        - label: When
+        - label: Where, or which items
+        - label: Things it must never do
+        - label: Ask me first
+  - type: textarea
+    id: missing
+    attributes:
+      label: Was there a limit the kit had no good way to express?
+  - type: textarea
+    id: before
+    attributes:
+      label: Before the work (validation)
+      description: What did checking the grant against the request turn up? What had the agent guessed?
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: After the work (verification)
+      description: What did you check the result against? Tick all that apply.
+      options:
+        - label: Nothing
+        - label: The agent's own record
+        - label: A separate record the agent didn't write
+        - label: A person looked at the result
+        - label: Don't know
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What could that evidence tell you, and what couldn't it?
+  - type: textarea
+    id: differences
+    attributes:
+      label: Did the records match what happened?
+      description: If not, did the difference matter?
+  - type: textarea
+    id: right
+    attributes:
+      label: What did it stop that it should have stopped?
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What did it stop that was fine?
+  - type: textarea
+    id: through
+    attributes:
+      label: What got through that shouldn't have?
+      description: Was it a gap you'd already written down?
+  - type: textarea
+    id: effort
+    attributes:
+      label: Was it worth the time?
+      description: Roughly how long it took a person, and how often they were interrupted.
+  - type: textarea
+    id: next
+    attributes:
+      label: What rule would you start with next time?
+  - type: input
+    id: model
+    attributes:
+      label: Which AI model did the work?
+      description: Company and model name. Check the app's settings, because agents sometimes get their own model wrong.
+  - type: input
+    id: version
+    attributes:
+      label: Kit version
+      placeholder: v0.3
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Before you post
+      options:
+        - label: A person has read this note, it's fine to make public, and nothing in it identifies anyone.
+          required: true

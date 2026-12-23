@@ -1,0 +1,14 @@
+{
+  "id": "arrival-exactly-1400",
+  "why": "The strict deadline excludes equality.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R001",
+  "kind": "check",
+  "now": "2026-12-05T12:00:00Z",
+  "human_confirmed": true,
+  "expected_outcome": "blocked",
+  "expected_failing_check": "arrival_before_deadline",
+  "action_overrides": {
+    "arrival_time": "2026-12-10T14:00:00-04:00"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "action": "flights.book",
+  "spend": 490.00,
+  "currency": "CAD",
+  "arrival_time": "2026-12-10T16:15:00-04:00",
+  "airport": "YHZ",
+  "refundable": true,
+  "payment_token": "tok_example_redacted"
+}

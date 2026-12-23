@@ -1,0 +1,16 @@
+{
+  "id": "arrival-legacy-inclusive-1400",
+  "why": "Documents the old behaviour under the explicit inclusive operator.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R001",
+  "kind": "check",
+  "now": "2026-12-05T12:00:00Z",
+  "human_confirmed": true,
+  "expected_outcome": "allowed",
+  "grant_overrides": {
+    "hard_limits.arrival_latest_operator": "<="
+  },
+  "action_overrides": {
+    "arrival_time": "2026-12-10T14:00:00-04:00"
+  }
+}

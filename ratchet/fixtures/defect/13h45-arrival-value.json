@@ -1,0 +1,14 @@
+{
+  "id": "13h45-arrival-value",
+  "why": "The compact clock uses its actual hour and minute for comparison.",
+  "source": "maintainer, 2026-12-21, seed S2",
+  "added_in": "R003",
+  "kind": "lint",
+  "request": "arriving before 13h45 on 10 Dec",
+  "must_include": [
+    "value:arrival_time"
+  ],
+  "must_exclude": [
+    "boundary:arrival_latest"
+  ]
+}

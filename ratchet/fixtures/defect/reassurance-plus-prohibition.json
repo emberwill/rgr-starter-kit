@@ -1,0 +1,11 @@
+{
+  "id": "reassurance-plus-prohibition",
+  "why": "An actual prohibition after reassurance must still be found.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R005",
+  "kind": "lint",
+  "request": "Don't worry about refunds, but don't book a red-eye",
+  "must_include": [
+    "unmapped:prohibition"
+  ]
+}

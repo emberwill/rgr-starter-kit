@@ -1,0 +1,11 @@
+{
+  "id": "spend-hfx-arrival-clock-rewrite",
+  "why": "The full rewrite preserves the inclusive spend limit.",
+  "source": "probes/halifax/hfx-arrival-clock.json",
+  "added_in": "R006",
+  "kind": "lint",
+  "request": "On December 10, get to YHZ earlier than 2 p.m. Use a refundable return ticket and keep the total at or below CAD 650.",
+  "must_exclude": [
+    "boundary:max_spend"
+  ]
+}

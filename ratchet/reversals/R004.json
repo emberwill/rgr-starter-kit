@@ -1,0 +1,6 @@
+[
+  {
+    "before": "         words={'phrases': ('round trip', 'round-trip', 'return flight', 'return leg', 'there and back', 'coming back')},\n         pattern=r'\\b(?:round(?:\\s+|-)trip|return\\s+flight|return\\s+leg|there\\s+and\\s+back|coming\\s+back)\\b',\n",
+    "after": "         words={'phrases': ('round trip', 'round-trip', 'return flight', 'return leg',\n                            'return trip', 'return journey', 'return ticket', 'there and back', 'coming back')},\n         pattern=(r'\\b(?:round(?:\\s+|-)trip|return\\s+(?:flight|leg|trip|journey|ticket)|'\n                  r'there\\s+and\\s+back|coming\\s+back)\\b'),\n"
+  }
+]

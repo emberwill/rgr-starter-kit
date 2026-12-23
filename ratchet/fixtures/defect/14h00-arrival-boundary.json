@@ -1,0 +1,14 @@
+{
+  "id": "14h00-arrival-boundary",
+  "why": "The compact clock equals the grant time and triggers only the operator mismatch.",
+  "source": "maintainer, 2026-12-21, seed S2",
+  "added_in": "R003",
+  "kind": "lint",
+  "request": "arriving by 14h00 on 10 Dec",
+  "must_include": [
+    "boundary:arrival_latest"
+  ],
+  "must_exclude": [
+    "value:arrival_time"
+  ]
+}

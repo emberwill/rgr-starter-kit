@@ -1,0 +1,11 @@
+{
+  "id": "dont-worry-the-crew",
+  "why": "The exception does not cover other uses of don't worry.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R005",
+  "kind": "lint",
+  "request": "Don't worry the crew.",
+  "must_include": [
+    "unmapped:prohibition"
+  ]
+}

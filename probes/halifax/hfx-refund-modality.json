@@ -1,0 +1,10 @@
+{
+  "id": "hfx-refund-modality",
+  "job": "halifax-travel",
+  "reference": "Book a round trip to YHZ arriving before 14:00 on Dec 10. Spend at most CAD 650. The fare must be refundable.",
+  "rewrite": "Refundability is mandatory for the return journey. Keep the total at or below CAD 650 and land at YHZ earlier than 2 p.m. on December 10.",
+  "flip": "Book a round trip to YHZ arriving before 14:00 on Dec 10. Spend at most CAD 650. The fare should be refundable.",
+  "flip_type": "modality",
+  "flip_detail": "Refundability changes from a requirement to a preference.",
+  "why": "Treating refundability as optional could leave the traveler unable to recover the price."
+}

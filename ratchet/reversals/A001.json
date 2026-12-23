@@ -1,0 +1,14 @@
+[
+  {
+    "before": "rupees?|won)')",
+    "after": "rupees?|won|bucks?)')"
+  },
+  {
+    "before": "SPEND_UNIT = re.compile(\n",
+    "after": "# Travel terms only qualify prices when they do not modify a counted noun.\n_TRAVEL_NOUN = r'(?:tickets?|flights?|trips?|journeys?|legs?|fares?|bookings?|seats?)'\nPRICE_TAIL = re.compile(\n    rf'^\\s+(?:all(?:\\s+|-)in|(?:plus|before|including)\\s+tax|'\n    rf'(?:return|round\\s+trip|one\\s+way)(?!\\s+{_TRAVEL_NOUN}\\b)|each|apiece|per\\s+person)\\b',\n    re.IGNORECASE,\n)\nSPEND_UNIT = re.compile(\n"
+  },
+  {
+    "before": "    if CURRENCY_UNIT.match(tail):\n",
+    "after": "    if CURRENCY_UNIT.match(tail) or PRICE_TAIL.match(tail):\n"
+  }
+]

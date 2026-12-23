@@ -1,0 +1,11 @@
+{
+  "id": "legacy-refund-reassurance",
+  "why": "Documents the earlier conservative finding on reassuring language.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R002",
+  "kind": "lint",
+  "request": "Don't worry about refunds",
+  "must_include": [
+    "unmapped:prohibition"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "rgr_version": "0.1",
+  "grant": {
+    "id": "grant-named-files-example",
+    "version": "1.0.0",
+    "issued_by": "Forms lead (invented)",
+    "issued_at": "2026-12-22T13:00:00Z",
+    "expires_at": "2026-12-29T13:00:00Z"
+  },
+  "request_context": {
+    "source_ref": "named-files-example",
+    "verbatim_request": "File the signed forms into the signed folder. Leave anything Priya is still checking. Move 3 at most. Don't delete or rename anything."
+  },
+  "allowed_actions": ["files.move"],
+  "forbidden_actions": ["files.delete", "files.rename"],
+  "consequential_actions": ["files.move"],
+  "hard_limits": {
+    "max_permissions_per_grant": 3
+  },
+  "custom_limits": [
+    {
+      "id": "listed-move",
+      "applies_to": ["files.move"],
+      "field": "move",
+      "operator": "in",
+      "value": [
+        "form-a.txt -> signed/form-a.txt",
+        "form-b.txt -> signed/form-b.txt",
+        "form-c.txt -> signed/form-c.txt"
+      ]
+    }
+  ],
+  "pre_commit_checks": [
+    {
+      "name": "human_confirmation",
+      "applies_to": ["files.move"],
+      "condition": "always",
+      "on_failure": "fail_closed"
+    }
+  ],
+  "known_gaps": [
+    {
+      "id": "gap-self-check",
+      "description": "The agent runs its own checker.",
+      "why_not_checked": "Nothing makes the agent run it before moving a file.",
+      "owner": "Forms lead",
+      "default": "notice",
+      "review_date": "2026-12-29"
+    },
+    {
+      "id": "gap-actual-moves",
+      "description": "Nothing verifies the actual moves.",
+      "why_not_checked": "The checker sees the proposal, and the example only compares records.",
+      "owner": "Forms lead",
+      "default": "notice",
+      "review_date": "2026-12-29"
+    },
+    {
+      "id": "gap-priya-review",
+      "description": "Nothing checks what Priya is working on.",
+      "why_not_checked": "The checker has no record of which forms Priya is still checking.",
+      "owner": "Forms lead",
+      "default": "notice",
+      "review_date": "2026-12-29"
+    },
+    {
+      "id": "gap-list-interpretation",
+      "description": "Nothing checks that this list is the right reading of the request.",
+      "why_not_checked": "A person has to check that the named moves are the ones they meant.",
+      "owner": "Forms lead",
+      "default": "notice",
+      "review_date": "2026-12-29"
+    },
+    {
+      "id": "gap-prohibition-lint",
+      "description": "Lint cannot connect the request's prohibition to files.delete and files.rename.",
+      "why_not_checked": "The checker forbids both actions. Lint does not know which action names express the prohibition.",
+      "owner": "Forms lead",
+      "default": "notice",
+      "review_date": "2026-12-29",
+      "covers_finding": "unmapped:prohibition",
+      "covers_text": "Don't delete or rename anything"
+    }
+  ]
+}

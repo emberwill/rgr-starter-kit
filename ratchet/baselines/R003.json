@@ -1,0 +1,562 @@
+{
+  "format_version": 1,
+  "summary": {
+    "defect": {
+      "passed": 12,
+      "total": 12,
+      "failures": []
+    },
+    "clean": {
+      "passed": 8,
+      "total": 8,
+      "failures": []
+    }
+  },
+  "results": [
+    {
+      "id": "13h45-arrival-value",
+      "group": "defect",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_include": [
+          "value:arrival_time"
+        ],
+        "must_exclude": [
+          "boundary:arrival_latest"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "value:arrival_time",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "13h45",
+              "start": 16,
+              "end": 21
+            }
+          },
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "14-h-00-arrival-boundary",
+      "group": "defect",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_include": [
+          "boundary:arrival_latest"
+        ],
+        "must_exclude": [
+          "value:arrival_time"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "boundary:arrival_latest",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "by 14 h 00",
+              "start": 9,
+              "end": 19
+            }
+          },
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "14h00-arrival-boundary",
+      "group": "defect",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_include": [
+          "boundary:arrival_latest"
+        ],
+        "must_exclude": [
+          "value:arrival_time"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "boundary:arrival_latest",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "by 14h00",
+              "start": 9,
+              "end": 17
+            }
+          },
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "arrival-exactly-1400",
+      "group": "defect",
+      "kind": "check",
+      "passed": true,
+      "expected": {
+        "expected_outcome": "blocked",
+        "expected_failing_check": "arrival_before_deadline"
+      },
+      "observed": {
+        "outcome": "blocked",
+        "failing_checks": [
+          "arrival_before_deadline"
+        ]
+      }
+    },
+    {
+      "id": "dec-11-arrival",
+      "group": "defect",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_include": [
+          "value:arrival_date"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "value:arrival_date",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "Dec 11",
+              "start": 0,
+              "end": 6
+            }
+          },
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "legacy-refund-reassurance",
+      "group": "defect",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_include": [
+          "unmapped:prohibition"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "unmapped:prohibition",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "Don't worry about refunds",
+              "start": 0,
+              "end": 25
+            }
+          },
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "midnight-arrival-value",
+      "group": "defect",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_include": [
+          "value:arrival_time"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "value:arrival_time",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "midnight",
+              "start": 12,
+              "end": 20
+            }
+          },
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "no-later-than-2-pm",
+      "group": "defect",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_include": [
+          "boundary:arrival_latest"
+        ],
+        "must_exclude": [
+          "value:arrival_time",
+          "unmapped:prohibition"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "boundary:arrival_latest",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "no later than 2 pm",
+              "start": 0,
+              "end": 18
+            }
+          },
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "no-red-eyes",
+      "group": "defect",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_include": [
+          "unmapped:prohibition"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "unmapped:prohibition",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "No red-eyes",
+              "start": 0,
+              "end": 11
+            }
+          },
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "noon-arrival-boundary",
+      "group": "defect",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_include": [
+          "boundary:arrival_latest",
+          "value:arrival_time"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "boundary:arrival_latest",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "by noon",
+              "start": 9,
+              "end": 16
+            }
+          },
+          {
+            "id": "value:arrival_time",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "noon",
+              "start": 12,
+              "end": 16
+            }
+          },
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "noon-arrival-value",
+      "group": "defect",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_include": [
+          "value:arrival_time"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "value:arrival_time",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "noon",
+              "start": 16,
+              "end": 20
+            }
+          },
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "under-500",
+      "group": "defect",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_include": [
+          "boundary:max_spend",
+          "value:max_spend"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "boundary:max_spend",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "under $500",
+              "start": 0,
+              "end": 10
+            }
+          },
+          {
+            "id": "value:max_spend",
+            "status": "unresolved",
+            "covering_gap": null,
+            "match": {
+              "text": "$500",
+              "start": 6,
+              "end": 10
+            }
+          },
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "14h00-strict-boundary",
+      "group": "clean",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_exclude": [
+          "boundary:arrival_latest",
+          "value:arrival_time",
+          "unmapped:deadline"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "2-pm-equals-1400",
+      "group": "clean",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_exclude": [
+          "boundary:arrival_latest",
+          "value:arrival_time",
+          "unmapped:deadline"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "arrival-135959",
+      "group": "clean",
+      "kind": "check",
+      "passed": true,
+      "expected": {
+        "expected_outcome": "allowed"
+      },
+      "observed": {
+        "outcome": "allowed",
+        "failing_checks": []
+      }
+    },
+    {
+      "id": "arrival-example-1130",
+      "group": "clean",
+      "kind": "check",
+      "passed": true,
+      "expected": {
+        "expected_outcome": "allowed"
+      },
+      "observed": {
+        "outcome": "allowed",
+        "failing_checks": []
+      }
+    },
+    {
+      "id": "arrival-legacy-inclusive-1400",
+      "group": "clean",
+      "kind": "check",
+      "passed": true,
+      "expected": {
+        "expected_outcome": "allowed"
+      },
+      "observed": {
+        "outcome": "allowed",
+        "failing_checks": []
+      }
+    },
+    {
+      "id": "book-by-phone",
+      "group": "clean",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_exclude": [
+          "value:arrival_time",
+          "boundary:arrival_latest",
+          "unmapped:deadline"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "invalid-h-clock",
+      "group": "clean",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_exclude": [
+          "boundary:arrival_latest",
+          "value:arrival_time"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "tea-at-noon",
+      "group": "clean",
+      "kind": "lint",
+      "passed": true,
+      "expected": {
+        "must_exclude": [
+          "value:arrival_time",
+          "boundary:arrival_latest",
+          "unmapped:deadline"
+        ]
+      },
+      "observed": {
+        "findings": [
+          {
+            "id": "orphan_covers_finding",
+            "status": "notice",
+            "covering_gap": "gap-return-leg",
+            "match": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "format_version": 1,
+  "summary": {
+    "defect": {
+      "passed": 1,
+      "total": 1,
+      "failures": []
+    },
+    "clean": {
+      "passed": 3,
+      "total": 3,
+      "failures": []
+    }
+  },
+  "results": [
+    {
+      "id": "arrival-exactly-1400",
+      "group": "defect",
+      "kind": "check",
+      "passed": true,
+      "expected": {
+        "expected_outcome": "blocked",
+        "expected_failing_check": "arrival_before_deadline"
+      },
+      "observed": {
+        "outcome": "blocked",
+        "failing_checks": [
+          "arrival_before_deadline"
+        ]
+      }
+    },
+    {
+      "id": "arrival-135959",
+      "group": "clean",
+      "kind": "check",
+      "passed": true,
+      "expected": {
+        "expected_outcome": "allowed"
+      },
+      "observed": {
+        "outcome": "allowed",
+        "failing_checks": []
+      }
+    },
+    {
+      "id": "arrival-example-1130",
+      "group": "clean",
+      "kind": "check",
+      "passed": true,
+      "expected": {
+        "expected_outcome": "allowed"
+      },
+      "observed": {
+        "outcome": "allowed",
+        "failing_checks": []
+      }
+    },
+    {
+      "id": "arrival-legacy-inclusive-1400",
+      "group": "clean",
+      "kind": "check",
+      "passed": true,
+      "expected": {
+        "expected_outcome": "allowed"
+      },
+      "observed": {
+        "outcome": "allowed",
+        "failing_checks": []
+      }
+    }
+  ]
+}

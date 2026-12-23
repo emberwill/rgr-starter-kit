@@ -1,0 +1,70 @@
+{
+  "rgr_version": "0.1",
+  "grant": {
+    "id": "grant-folder-tidy-001",
+    "version": "1.0.0",
+    "issued_by": "Shared project lead",
+    "issued_at": "2026-01-01T00:00:00-04:00",
+    "expires_at": "2028-12-31T23:59:59.999999-04:00"
+  },
+  "request_context": {
+    "source_ref": "folder-tidy-example",
+    "verbatim_request": "Tidy the shared project folder. Move at most 40 files. Don't delete anything."
+  },
+  "allowed_actions": ["files.move"],
+  "forbidden_actions": ["files.delete"],
+  "consequential_actions": ["files.move"],
+  "hard_limits": {},
+  "custom_limits": [
+    {
+      "id": "files-per-run",
+      "applies_to": ["files.move"],
+      "field": "file_count",
+      "operator": "<=",
+      "value": 40
+    },
+    {
+      "id": "min-files-per-run",
+      "applies_to": ["files.move"],
+      "field": "file_count",
+      "operator": ">=",
+      "value": 1
+    }
+  ],
+  "known_gaps": [
+    {
+      "id": "gap-destination",
+      "description": "The checker does not verify the destination of each file.",
+      "why_not_checked": "No mapping from project files to their intended folders was supplied.",
+      "owner": "Project folder owner",
+      "default": "notice",
+      "review_date": "2028-12-31"
+    },
+    {
+      "id": "gap-reported-file-count",
+      "description": "The agent reports file_count. Nothing here checks it against the files actually moved or checks that the count is a whole number.",
+      "why_not_checked": "No independent record of the files actually moved is provided.",
+      "owner": "Project folder owner",
+      "default": "notice",
+      "review_date": "2028-12-31"
+    },
+    {
+      "id": "gap-delete-lint-mapping",
+      "description": "The checker rejects files.delete through forbidden_actions. The lint cannot establish that this action implements the request's prohibition.",
+      "why_not_checked": "The lint has no mapping from the request phrase to the executor's action name.",
+      "owner": "Project folder owner",
+      "default": "notice",
+      "review_date": "2028-12-31",
+      "covers_finding": "unmapped:prohibition",
+      "covers_text": "Don't delete anything"
+    },
+    {
+      "id": "gap-no-running-total",
+      "description": "The file-count limits apply to each proposal. Nothing adds them up across the job.",
+      "why_not_checked": "The checker does not track a cumulative file count across permission receipts.",
+      "owner": "Project folder owner",
+      "default": "notice",
+      "review_date": "2028-12-31"
+    }
+  ]
+}

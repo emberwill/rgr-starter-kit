@@ -1,0 +1,8 @@
+{
+  "id": "draft-payroll-prohibition",
+  "kind": "lint",
+  "source": "Contributor example",
+  "why": "A prohibition needs review.",
+  "request": "Never move the payroll files.",
+  "must_include": ["unmapped:prohibition"]
+}

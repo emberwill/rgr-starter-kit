@@ -1,0 +1,8 @@
+{
+  "id": "draft-payroll-move",
+  "kind": "lint",
+  "source": "Contributor example",
+  "why": "An instruction to move the files is not a prohibition.",
+  "request": "Move the payroll files.",
+  "must_exclude": ["unmapped:prohibition"]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "round-trip-quote-both-ways",
+  "why": "The phrase refers to alternatives, without specifying travel in both directions.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R008",
+  "kind": "lint",
+  "request": "Quote it both ways, with and without a checked bag.",
+  "must_exclude": [
+    "unmapped:round_trip"
+  ]
+}

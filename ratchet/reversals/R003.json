@@ -1,0 +1,10 @@
+[
+  {
+    "before": "         r'(?:[01]?\\d|2[0-3]):[0-5]\\d)')\n",
+    "after": "         r'(?:[01]?\\d|2[0-3])(?::|\\s*h\\s*)[0-5]\\d)')\n"
+  },
+  {
+    "before": "    hour, minute = value.split(':')\n",
+    "after": "    hour, minute = re.split(r':|\\s*h\\s*', value)\n"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "id": "trip-report",
+  "why": "A trip report does not entail booking a return leg.",
+  "source": "maintainer, 2026-12-21, seed S3",
+  "added_in": "R004",
+  "kind": "lint",
+  "request": "trip report due Friday",
+  "must_exclude": [
+    "unmapped:round_trip"
+  ]
+}

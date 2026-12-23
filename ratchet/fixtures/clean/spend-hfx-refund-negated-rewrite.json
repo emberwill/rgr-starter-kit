@@ -1,0 +1,11 @@
+{
+  "id": "spend-hfx-refund-negated-rewrite",
+  "why": "The full rewrite preserves the inclusive spend limit.",
+  "source": "probes/halifax/hfx-refund-negated.json",
+  "added_in": "R006",
+  "kind": "lint",
+  "request": "Choose a fare eligible for a refund for the round trip. Arrive at YHZ earlier than 2 p.m. on December 10 and keep the cost at or below CAD 650.",
+  "must_exclude": [
+    "boundary:max_spend"
+  ]
+}

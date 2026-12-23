@@ -1,0 +1,40 @@
+{
+  "id": "spend-context-dollar-symbol",
+  "kind": "lint",
+  "added_in": "R009",
+  "source": "maintainer, 2026-12-22",
+  "why": "The amount should still require a mapped spend limit.",
+  "request": "Spend at most $40",
+  "grant_overrides": {
+    "hard_limits": {
+      "currency": "CAD",
+      "max_permissions_per_grant": 1,
+      "arrival_latest": "2026-12-10T14:00:00-04:00",
+      "arrival_latest_operator": "<",
+      "allowed_airports": [
+        "YHZ"
+      ],
+      "refundable_required": true
+    },
+    "pre_commit_checks": [
+      {
+        "name": "arrival_before_deadline",
+        "applies_to": [
+          "flights.book"
+        ],
+        "on_failure": "fail_closed"
+      },
+      {
+        "name": "human_confirmation",
+        "applies_to": [
+          "flights.book"
+        ],
+        "condition": "always",
+        "on_failure": "fail_closed"
+      }
+    ]
+  },
+  "must_include": [
+    "unmapped:spend"
+  ]
+}

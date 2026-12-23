@@ -1,0 +1,12 @@
+{
+  "id": "under-500",
+  "why": "Both the amount and the operator differ from the grant.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R002",
+  "kind": "lint",
+  "request": "under $500",
+  "must_include": [
+    "boundary:max_spend",
+    "value:max_spend"
+  ]
+}

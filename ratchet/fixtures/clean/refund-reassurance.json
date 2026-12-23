@@ -1,0 +1,11 @@
+{
+  "id": "refund-reassurance",
+  "why": "Reassurance about refunds is not an instruction to avoid refunds.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R005",
+  "kind": "lint",
+  "request": "Don't worry about refunds…",
+  "must_exclude": [
+    "unmapped:prohibition"
+  ]
+}

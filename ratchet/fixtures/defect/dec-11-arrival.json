@@ -1,0 +1,11 @@
+{
+  "id": "dec-11-arrival",
+  "why": "December 11 differs from the grant's December 10.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R002",
+  "kind": "lint",
+  "request": "Dec 11",
+  "must_include": [
+    "value:arrival_date"
+  ]
+}

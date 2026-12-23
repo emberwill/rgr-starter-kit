@@ -1,0 +1,11 @@
+{
+  "id": "midnight-arrival-value",
+  "why": "A named midnight arrival is at 00:00.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R002",
+  "kind": "lint",
+  "request": "Arriving at midnight on Dec 10",
+  "must_include": [
+    "value:arrival_time"
+  ]
+}

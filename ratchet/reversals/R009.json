@@ -1,0 +1,18 @@
+[
+  {
+    "before": "CLOCK = (r'",
+    "after": "# Currency words are cues even when they do not identify a single currency.\nCURRENCY_WORD = (r'(?:(?:Canadian|American|U\\.?S\\.?|Australian|New\\s+Zealand|British|'\n                 r'Hong\\s+Kong|Singapore|Swiss|Indian|Chinese|Japanese|South\\s+Korean)\\s+)?'\n                 r'(?:dollars?|euros?|pounds?(?:\\s+sterling)?|yen|yuan|renminbi|francs?|rupees?|won)')\nCURRENCY_UNIT = re.compile(r'^\\s+' + CURRENCY_WORD + r'\\b', re.IGNORECASE)\nBOUND_MONEY = rf'(?:{MONEY}|{CURRENCY_WORD}\\b\\s+{NUMBER}|{NUMBER}(?:\\s*[$€£])?)'\nSPEND_CUE = re.compile(r'\\b(?:spend|cost|price|fare|budget|pay|total)\\b', re.IGNORECASE)\n# Sentence punctuation and common conjunctions bound the cue's scope. A\n# separator between digits may belong to a date, clock, or decimal amount.\nSPEND_CLAUSE_BREAK = re.compile(\n    r'(?<!\\d)[,.:]|[,.:](?!\\d)|[;!?\\n]|\\b(?:and|or|but|then|while|whereas)\\b', re.IGNORECASE\n)\nSPEND_UNIT = re.compile(\n    r'^\\s*(?!(?:at|by|for|from|of|on|please|to|today|tomorrow|with|without)\\b)(?:[^\\W\\d_]|[%°])',\n    re.IGNORECASE,\n)\nCLOCK = (r'"
+  },
+  {
+    "before": "         fields=('max_spend', 'max_spend_operator'), scalar=rf'(?:{MONEY}|{NUMBER})',\n         trigger='Money boundary phrase directly followed by an amount; operator differs.'),\n",
+    "after": "         fields=('max_spend', 'max_spend_operator'), scalar=BOUND_MONEY,\n         trigger='Limit phrase followed by a monetary amount; operator differs.'),\n"
+  },
+  {
+    "before": "def _scan(text: str, grant: dict[str, Any]) -> list[dict[str, Any]]:\n",
+    "after": "def _is_spend_boundary(text: str, match: re.Match[str]) -> bool:\n    \"\"\"Distinguish a bounded quantity from a bound on spending.\"\"\"\n    if not re.fullmatch(NUMBER, match.group('scalar')):\n        return True\n\n    tail = text[match.end():]\n    if CURRENCY_UNIT.match(tail):\n        return True\n    right_clause = SPEND_CLAUSE_BREAK.split(tail, maxsplit=1)[0]\n    if not SPEND_UNIT.match(right_clause):\n        return True\n\n    left_clause = SPEND_CLAUSE_BREAK.split(text[:match.start()])[-1]\n    return bool(SPEND_CUE.search(left_clause) or SPEND_CUE.search(right_clause))\n\n\ndef _scan(text: str, grant: dict[str, Any]) -> list[dict[str, Any]]:\n"
+  },
+  {
+    "before": "            if fid == 'boundary:max_spend':\n                amounts[match.span('scalar')] = match.group('scalar')\n",
+    "after": "            if fid == 'boundary:max_spend':\n                if not _is_spend_boundary(text, match):\n                    continue\n                amounts[match.span('scalar')] = match.group('scalar')\n"
+  }
+]

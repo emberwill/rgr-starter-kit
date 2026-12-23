@@ -1,0 +1,14 @@
+{
+  "id": "arrival-at-or-before-inclusive",
+  "why": "Inclusive wording matches an inclusive deadline.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R007",
+  "kind": "lint",
+  "request": "Arrive at or before 14:00.",
+  "grant_overrides": {
+    "hard_limits.arrival_latest_operator": "<="
+  },
+  "must_exclude": [
+    "boundary:arrival_latest"
+  ]
+}

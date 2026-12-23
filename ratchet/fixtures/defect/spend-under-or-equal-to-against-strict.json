@@ -1,0 +1,25 @@
+{
+  "id": "spend-under-or-equal-to-against-strict",
+  "why": "Inclusive wording differs from a strict spend limit.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R006",
+  "kind": "lint",
+  "request": "Keep the total under or equal to CAD 650.",
+  "grant_overrides": {
+    "hard_limits": {
+      "max_spend": 650.0,
+      "currency": "CAD",
+      "max_permissions_per_grant": 1,
+      "arrival_latest": "2026-12-10T14:00:00-04:00",
+      "arrival_latest_operator": "<",
+      "allowed_airports": [
+        "YHZ"
+      ],
+      "refundable_required": true,
+      "max_spend_operator": "<"
+    }
+  },
+  "must_include": [
+    "boundary:max_spend"
+  ]
+}

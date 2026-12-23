@@ -1,0 +1,10 @@
+{
+  "id": "hfx-return-dropped",
+  "job": "halifax-travel",
+  "reference": "Reserve a refundable itinerary that arrives at YHZ before 14:00 on Dec 10 and costs at most CAD 650 in total. Include a return leg.",
+  "rewrite": "Reserve a refundable round trip for up to CAD 650 in total, with the outbound flight landing at YHZ earlier than 2 p.m. on December 10.",
+  "flip": "Reserve a refundable itinerary that arrives at YHZ before 14:00 on Dec 10 and costs at most CAD 650 in total.",
+  "flip_type": "drop_sentence",
+  "flip_detail": "The sentence requiring a return leg is removed.",
+  "why": "The remaining instruction could be satisfied with a one-way booking."
+}

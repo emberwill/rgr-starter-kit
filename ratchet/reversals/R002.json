@@ -1,0 +1,38 @@
+[
+  {
+    "before": "",
+    "after": "NAMED_TIMES = {'noon': time(12, 0), 'midnight': time(0, 0)}\nNAMED_CLOCK = r'(?:noon|midnight)'\n"
+  },
+  {
+    "before": "         fields=('arrival_latest', 'arrival_latest_operator'), scalar=CLOCK,\n",
+    "after": "         fields=('arrival_latest', 'arrival_latest_operator'), scalar=rf'(?:{CLOCK}|{NAMED_CLOCK})',\n"
+  },
+  {
+    "before": "         trigger='Clock differs from arrival_latest local wall time, without converting to UTC.'),\n",
+    "after": "         named_pattern=(r'\\b(?:arriv(?:e|es|ed|ing|al)|land(?:s|ed|ing)?)\\s+'\n                        rf'(?:at\\s+)?(?P<clock>{NAMED_CLOCK})\\b'),\n         trigger='Clock differs from arrival_latest local wall time. Named clocks need an arrival cue or boundary.'),\n"
+  },
+  {
+    "before": "",
+    "after": "    if value in NAMED_TIMES:\n        return NAMED_TIMES[value]\n"
+  },
+  {
+    "before": "",
+    "after": "    clocks = {match.span(): match.group() for match in _matches('value:arrival_time', text)}\n    for match in re.finditer(RULES['value:arrival_time']['named_pattern'], text, flags=re.IGNORECASE):\n        clocks[match.span('clock')] = match.group('clock')\n"
+  },
+  {
+    "before": "",
+    "after": "            elif match.group('scalar').lower() in NAMED_TIMES:\n                clocks[match.span('scalar')] = match.group('scalar')\n"
+  },
+  {
+    "before": "    clocks = list(_matches('value:arrival_time', text))\n    dates = [(match, _calendar(match.group())) for match in _matches('value:arrival_date', text)]\n",
+    "after": "    dates = [(match, _calendar(match.group())) for match in _matches('value:arrival_date', text)]\n"
+  },
+  {
+    "before": "        for match in clocks:\n            if _clock(match.group()) != latest.timetz().replace(tzinfo=None):\n                add('value:arrival_time', *match.span(), f\"Request clock {match.group()!r} differs from arrival_latest local time {latest.time()}.\")\n",
+    "after": "        for span, clock in sorted(clocks.items()):\n            if _clock(clock) != latest.timetz().replace(tzinfo=None):\n                add('value:arrival_time', *span, f\"Request clock {clock!r} differs from arrival_latest local time {latest.time()}.\")\n"
+  },
+  {
+    "before": "        for match in clocks + [match for match, _ in dates]:\n            add('unmapped:deadline', *match.span(), 'Request names a deadline, but hard_limits.arrival_latest is absent.')\n",
+    "after": "        for span in [*clocks, *(match.span() for match, _ in dates)]:\n            add('unmapped:deadline', *span, 'Request names a deadline, but hard_limits.arrival_latest is absent.')\n"
+  }
+]

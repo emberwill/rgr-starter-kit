@@ -1,0 +1,6 @@
+[
+  {
+    "before": "                'inclusive': ('up to', 'at most', 'no more than', 'maximum', 'max')},",
+    "after": "                'inclusive': ('up to', 'at most', 'no more than', 'maximum', 'max',\n                              'at or below', 'at or under', 'equal to or below', 'equal to or under',\n                              'below or equal to', 'under or equal to')},"
+  }
+]

@@ -1,0 +1,6 @@
+{"work_id":"halifax-start","started_at":"2026-12-10T09:12:00-04:00","grant_id":"grant-travel-2026-001","request_ref":"halifax-booking","action":"flights.book","scope":{"airport":"YHZ","spend":540.0,"arrival_time":"2026-12-10T15:30:00Z"},"run_id":"executor-start"}
+{"work_id":"late-start","started_at":"2026-12-10T09:20:00-04:00","grant_id":"grant-travel-2026-001","request_ref":"late-booking","action":"flights.book","scope":{"airport":"YHZ","spend":530}}
+{"work_id":"changed-scope","started_at":"2026-12-10T09:16:00-04:00","grant_id":"grant-travel-2026-001","request_ref":"halifax-booking","action":"flights.book","scope":{"airport":"YHZ","spend":590}}
+{"work_id":"blocked-start","started_at":"2026-12-10T09:18:00-04:00","grant_id":"grant-travel-2026-001","request_ref":"blocked-booking","action":"flights.book","scope":{"airport":"YHZ","spend":750}}
+{"work_id":"ambiguous-start","started_at":"2026-12-10T09:23:00-04:00","grant_id":"grant-travel-2026-001","request_ref":"ambiguous-booking","action":"flights.book","scope":{"airport":"YHZ","spend":550}}
+{"work_id":

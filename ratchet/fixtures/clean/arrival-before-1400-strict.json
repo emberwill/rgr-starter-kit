@@ -1,0 +1,11 @@
+{
+  "id": "arrival-before-1400-strict",
+  "why": "Strict wording matches the Halifax deadline.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R007",
+  "kind": "lint",
+  "request": "Arrive before 14:00.",
+  "must_exclude": [
+    "boundary:arrival_latest"
+  ]
+}

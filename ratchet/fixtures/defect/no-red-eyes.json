@@ -1,0 +1,11 @@
+{
+  "id": "no-red-eyes",
+  "why": "An explicit prohibition remains visible.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R002",
+  "kind": "lint",
+  "request": "No red-eyes",
+  "must_include": [
+    "unmapped:prohibition"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "tea-at-noon",
+  "why": "A named clock in a tea reference does not set the arrival deadline.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R002",
+  "kind": "lint",
+  "request": "afternoon tea at noon is fine",
+  "must_exclude": [
+    "value:arrival_time",
+    "boundary:arrival_latest",
+    "unmapped:deadline"
+  ]
+}

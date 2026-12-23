@@ -1,0 +1,13 @@
+{
+  "id": "book-by-phone",
+  "why": "By phone names a channel, not a deadline.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R002",
+  "kind": "lint",
+  "request": "Book it by phone",
+  "must_exclude": [
+    "value:arrival_time",
+    "boundary:arrival_latest",
+    "unmapped:deadline"
+  ]
+}

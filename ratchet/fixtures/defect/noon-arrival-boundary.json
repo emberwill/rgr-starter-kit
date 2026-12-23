@@ -1,0 +1,12 @@
+{
+  "id": "noon-arrival-boundary",
+  "why": "A named clock also takes the boundary rule.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R002",
+  "kind": "lint",
+  "request": "Arriving by noon on Dec 10",
+  "must_include": [
+    "boundary:arrival_latest",
+    "value:arrival_time"
+  ]
+}

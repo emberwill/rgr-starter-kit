@@ -1,0 +1,11 @@
+{
+  "id": "round-trip-travel-both-ways",
+  "why": "Travel wording specifies a return leg and must produce the recorded finding.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R008",
+  "kind": "lint",
+  "request": "Travel both ways by train.",
+  "must_record": {
+    "unmapped:round_trip": "gap-return-leg"
+  }
+}

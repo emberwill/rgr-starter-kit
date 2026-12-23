@@ -1,0 +1,11 @@
+{
+  "id": "round-trip-see-both-ways",
+  "why": "The phrase refers to alternatives, without specifying travel in both directions.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R008",
+  "kind": "lint",
+  "request": "They can see it both ways.",
+  "must_exclude": [
+    "unmapped:round_trip"
+  ]
+}

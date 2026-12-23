@@ -1,0 +1,11 @@
+{
+  "id": "arrival-at-or-earlier-than-against-strict",
+  "why": "Inclusive wording differs from the strict Halifax deadline.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R007",
+  "kind": "lint",
+  "request": "Arrive at or earlier than 14:00.",
+  "must_include": [
+    "boundary:arrival_latest"
+  ]
+}

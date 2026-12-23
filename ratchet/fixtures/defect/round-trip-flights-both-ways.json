@@ -1,0 +1,11 @@
+{
+  "id": "round-trip-flights-both-ways",
+  "why": "Travel wording specifies a return leg and must produce the recorded finding.",
+  "source": "maintainer, 2026-12-21",
+  "added_in": "R008",
+  "kind": "lint",
+  "request": "Book flights both ways to Halifax, arriving before 14:00 on Dec 10.",
+  "must_record": {
+    "unmapped:round_trip": "gap-return-leg"
+  }
+}
