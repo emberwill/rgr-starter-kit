@@ -6,6 +6,10 @@ This kit lets you write those answers down in one small file, check each action 
 
 **v0.3 is an early release.** Expect rough edges, and please report them.
 
+## Start small
+
+You may not need the whole kit. [The slab](SLAB.md) is a short form you paste into your agent's instructions. The agent fills it in before it does something that matters, and you say yes or no. Come back for the rest when a job repeats, has a firm limit, or needs a record someone else can check.
+
 ## Try it in five minutes
 
 The sample job: *"Tidy the shared project folder. Move at most 40 files. Don't delete anything."*

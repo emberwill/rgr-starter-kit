@@ -10,7 +10,7 @@ You can draft the grant. You can't approve it.
 
 **1. Get the request in their words.** Copy the job into `verbatim_request` exactly, typos included. Leave out setup instructions like "follow AGENTS.md". Don't improve it.
 
-**2. Check that this kit fits.** It suits a job made of separate actions with limits you can state: a list, a count, an amount, a time, a yes or no. If it doesn't fit, say so and stop. If it does, match the effort to the job. A small job that's easy to undo needs a short grant, a few practice checks and one receipt for each action.
+**2. Check that this kit fits.** It suits a job made of separate actions with limits you can state: a list, a count, an amount, a time, a yes or no. If it doesn't fit, say so and stop. If one yes would cover the whole job and nobody will need to check the record later, suggest [the slab](SLAB.md) instead. Otherwise, match the effort to the job. A small job that's easy to undo needs a short grant, a few practice checks and one receipt for each action.
 
 **3. Look before you draft.** Looking is fine if it changes nothing. If it could expose something private, cost money or affect someone, ask first. Look inside the things you'll be working on, because names can mislead. Tell the person what you read.
 
