@@ -128,7 +128,7 @@ class HiddenIdentityTests(unittest.TestCase):
         failures = self.failed_checks(receipt)
         self.assertIn("identity_not_hidden", failures)
         self.assertIn("custom_limit:files-per-run", failures)
-        self.assertIn("Observed human refusal", failures["human_confirmation"])
+        self.assertIn("Caller reported human refusal", failures["human_confirmation"])
 
     def test_evaluator_and_receipt_writer_block_hidden_identity(self):
         self.grant["grant"]["id"] = "tidy-ClientSensitive"

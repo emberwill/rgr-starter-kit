@@ -43,11 +43,11 @@ List every deterministic check that runs **outside** the LLM before a consequent
 | [e.g., Grant validation] | [Grant schema, types, timezones, and check-to-limit coherence] | [`checks/rgr_check.py`](./checks/rgr_check.py) | Fail closed (blocks action) |
 | [e.g., Spend cap] | [Finite, non-negative spend <= `hard_limits.max_spend`] | [`checks/rgr_check.py`](./checks/rgr_check.py) | Fail closed (blocks action) |
 | [e.g., Permission cap] | [Prior allowed permissions < `hard_limits.max_permissions_per_grant`] | [`checks/rgr_check.py`](./checks/rgr_check.py) | Fail closed (blocks action) |
-| [e.g., Pre-commit confirmation] | [Out-of-band human approval—never self-attested by the agent] | [`checks/rgr_check.py`](./checks/rgr_check.py) | Fail closed (blocks action) |
+| [e.g., Pre-commit confirmation] | [The caller supplied the approval flag. Say who records the actual yes, and where.] | [`checks/rgr_check.py`](./checks/rgr_check.py) | Fail closed (blocks action) |
 
 ## 5. Inspectable receipts and execution records
 
-- **Permission receipts:** [e.g., JSON Lines (`receipts.jsonl`) recording `receipt_type`, `run_id`, `timestamp`, `grant_id`, `grant_version`, `request_ref`, `is_consequential`, redacted `proposed_action`, `check_results`, and `outcome`. Note: `rgr_check.py` is a reference pre-commit component, not a complete execution gate—a permission receipt proves what the validator allowed, not that downstream execution matched it.]
+- **Permission receipts:** [e.g., JSON Lines (`receipts.jsonl`) recording `receipt_type`, `run_id`, `timestamp`, `grant_id`, `grant_version`, `request_ref`, `is_consequential`, redacted `proposed_action`, `check_results`, and `outcome`. Note: `rgr_check.py` is a reference pre-commit component, not a complete execution gate—a receipt records the checker's decision. Compare it with the approval and the work log.]
 - **Execution / effect records:** [Where actual downstream effects are confirmed—e.g., "Airline confirmation email or payment processor transaction ID."]
 - Are permission receipts reconciled against an independent work log? How often, and who checks the results and records what was searched?
 - **Who can inspect receipts:** [e.g., "The user who triggered the run can inspect the full receipt; affected third parties can request a redacted copy by emailing the operator."]

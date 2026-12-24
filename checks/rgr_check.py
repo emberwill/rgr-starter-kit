@@ -684,7 +684,7 @@ def evaluate_action(
 
 def _refusal_record() -> dict[str, Any]:
     return {"check": "human_confirmation", "passed": False,
-            "detail": "Observed human refusal recorded out of band"}
+            "detail": "Caller reported human refusal"}
 
 
 def _evaluate_action(
@@ -868,7 +868,7 @@ def _evaluate_action(
                           if gap["default"] == "hold" and gap["id"] not in acknowledged_gaps]
         record("known_gaps_acknowledged", not unacknowledged,
                f"Approval missing: out-of-band --ack-gap required for {unacknowledged}"
-               if unacknowledged else "All held known gaps acknowledged out of band")
+               if unacknowledged else "Caller reported that all held known gaps were acknowledged")
         if unacknowledged:
             return "approval_missing", checks, is_consequential
 
@@ -916,7 +916,7 @@ def _evaluate_action(
                 )
             return "approval_missing", checks, is_consequential
 
-        record("human_confirmation", True, "Approval received out of band")
+        record("human_confirmation", True, "Caller reported human approval")
 
     return "allowed", checks, is_consequential
 

@@ -87,6 +87,6 @@ Real requests and receipts can be private. Git ignores files here that start wit
 
 Found something it gets wrong? Bring that case, plus a similar one it should leave alone. [Here's how](CONTRIBUTING.md). Examples from other kinds of work are especially welcome.
 
-Used it on a real job? [Leave a field note](docs/field-notes.md). It takes about five minutes, and it leaves out anything private.
+Used it on a real job? [Leave a public field note](docs/field-notes.md). It takes about five minutes. Remove private details before you post.
 
 [MIT licence](LICENSE) · [The idea behind it](https://relativelygoodregulation.org)

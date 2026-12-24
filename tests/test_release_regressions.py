@@ -136,7 +136,7 @@ class ReleaseRegressionTests(unittest.TestCase):
             with self.subTest(action=action, expected=expected, consequential=grant["consequential_actions"]):
                 receipt, _ = cli(grant, action, now, "--human-rejected")
                 self.assertEqual(receipt["outcome"], expected)
-                self.assertTrue(any("Observed human refusal" in check["detail"]
+                self.assertTrue(any("Caller reported human refusal" in check["detail"]
                                     for check in receipt["check_results"]))
 
     def test_every_key_rename_is_rejected_by_both_tools(self):

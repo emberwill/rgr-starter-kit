@@ -160,7 +160,7 @@ class Stage9CheckerAndLintTests(unittest.TestCase):
 
     def test_actual_rule_evaluation_supersedes_claim_notice(self):
         self.grant["pre_commit_checks"] = [self.gate]
-        for condition, detail in (("always", "Approval received"),
+        for condition, detail in (("always", "Caller reported human approval"),
                                   ("spend > 5", "Cannot evaluate spend condition")):
             with self.subTest(condition=condition):
                 self.gate["condition"] = condition

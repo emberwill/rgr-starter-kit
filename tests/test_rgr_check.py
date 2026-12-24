@@ -54,7 +54,7 @@ class TestRGRCheck(unittest.TestCase):
         )
         self.assertEqual(outcome, "allowed")
         self.assertTrue(is_conseq)
-        self.assertIn("Approval received", checks[-1]["detail"])
+        self.assertIn("Caller reported human approval", checks[-1]["detail"])
 
     def test_approval_unnecessary_does_not_claim_human_confirmed(self) -> None:
         threshold_grant = copy.deepcopy(self.grant)
@@ -80,7 +80,7 @@ class TestRGRCheck(unittest.TestCase):
             self.grant, _valid_booking(), human_rejected=True, now=FIXED_NOW
         )
         self.assertEqual(outcome, "human_rejected")
-        self.assertIn("Observed human refusal", checks[-1]["detail"])
+        self.assertIn("Caller reported human refusal", checks[-1]["detail"])
 
     def test_self_attested_human_confirmation_returns_approval_missing(self) -> None:
         payload = _valid_booking(human_confirmed=True)
