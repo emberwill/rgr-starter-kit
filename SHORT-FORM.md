@@ -1,4 +1,4 @@
-# The slab
+# The short form
 
 A short form for an AI agent to fill in before it does something that matters. Paste it above your request, or into your agent's instructions. The agent should show you its plan and wait for your yes. It can still act without waiting.
 

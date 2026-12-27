@@ -8,7 +8,7 @@ This kit lets you write those answers down in one small file, check each action 
 
 ## Start small
 
-You may not need the whole kit. [The slab](SLAB.md) is a short form you paste into your agent's instructions. The agent fills it in before it does something that matters, and you say yes or no. Come back for the rest when a job repeats, has a firm limit, or needs a record someone else can check.
+You may not need the whole kit. Paste [the short form](SHORT-FORM.md) into your agent's instructions. The agent fills it in before it does something that matters, and you say yes or no. Come back for the rest when a job repeats, has a firm limit, or needs a record someone else can check.
 
 ## Try it in five minutes
 

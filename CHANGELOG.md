@@ -22,7 +22,7 @@ need `covers_text` quoting the request. Classify every allowed action in
 - Lint names consequential actions that lack a human confirmation rule.
 - The named-files example lists exact moves, requires confirmation and caps the job at three approvals.
 - Receipts say the caller reported approval or refusal. The checker can't tell who supplied the flag.
-- `SLAB.md` is a short form for jobs that don't need the whole kit.
+- `SHORT-FORM.md` is for jobs that don't need the whole kit.
 - `RGR.md` asks who is worse off if the work goes exactly as planned.
 - `AGENTS.md` was revised after five agents used the kit on the same small job and now tells agents to stop and ask if something has changed since approval.
 
